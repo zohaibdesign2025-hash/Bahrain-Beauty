@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif-italic: "Playfair Display", Georgia, serif;
+  --color-accent: #f21f32;
+  --color-accent-hover: #d11728;
+  --color-canvas: #f3f4f5;
+  --color-ink: #111111;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #f3f4f5;
+    color: #111111;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-sans);
+    text-wrap: balance;
+  }
+
+  .editorial-italic {
+    font-family: var(--font-serif-italic);
+    font-style: italic;
+    font-weight: 400;
+  }
+}
